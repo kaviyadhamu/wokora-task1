@@ -2,7 +2,7 @@
 
 A small notes app: an Express API that keeps notes in a JSON file, and a page that lists, adds and deletes them with fetch(), without reloading.
 
-**Live app:** PASTE YOUR RENDER LINK HERE
+**Live app:** node check-api.mjs https://wokora-task1.onrender.com
 
 **Built for:** Workora Full Stack Development, Task 1 (Quick Note Application)
 
